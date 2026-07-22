@@ -1,7 +1,7 @@
 # Superstore Sales & Profit Performance Dashboard
 
 ##  Project Links
--  *Live Interactive Dashboard*: [View on Tableau Public](INSERT_YOUR_TABLEAU_PUBLIC_LINK_HERE)
+-  *Live Interactive Dashboard*: [View on Tableau Public] (https://public.tableau.com/app/profile/vaishnavi.kadam4339/viz/SuperstoreSalesAnalysis_17847389289720/Story2#1)
 
 ##  Project Overview
 This project presents an interactive sales performance dashboard created using *Tableau*. The main objective is to analyze total sales, profitability, and quantity sold across different product categories, customer segments, and geographic regions.
